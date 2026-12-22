@@ -1,0 +1,8 @@
+{
+  "cols": 8,
+  "rows": 8,
+  "cell": 256,
+  "pad": 8,
+  "capacity": 64,
+  "closed": false
+}
